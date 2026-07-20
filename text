@@ -1,3 +1,4 @@
+ HEAD
 public class HelloWorld {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
@@ -7,4 +8,11 @@ public class HelloWorld {
 my code is done
 
 this code from nitin
+=======
+hello iam nitin
+I am working on js
+
+// Prints to the web console
+console.log("Hello, World!");
+ dev1
 
